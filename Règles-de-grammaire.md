@@ -3,16 +3,23 @@
 ```python
 ''' program : function '''
 // V1 sans paramètre ''' function : FUNC_IDENTIFIER '('')' '{' body '}'  ''' 
+// V2 avec paramètre ''' function : FUNC_IDENTIFIER parameters_expression '{' body '}'
 ```
 
 
 
+## Booleans
+```python
+// p_expression_boolean
+expression : BOOLEAN
+p[0] = AST.BooleanNode(p[1])
+```
 
 ## Opérateurs condition
 condition :
 
 ```python
-''' expression cond
+''' expression : expression x expression '''
 ```
 
 ## Actuel
