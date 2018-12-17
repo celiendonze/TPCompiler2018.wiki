@@ -132,7 +132,7 @@ print(c) // output: hello world
 
 ### Commentaires
 ```c
-// this is a one-line comment%
+// this is a one-line comment
 
 /*this
  is
